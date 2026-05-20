@@ -1,0 +1,79 @@
+EMA LONELINESS TRAINING READINESS REPORT
+============================================================
+
+INPUT FILE
+F:\PythonProject\lonely_update\data\processed\ema\daily_loneliness_with_targets.csv
+
+OUTPUT FILES
+Participant features: F:\PythonProject\lonely_update\data\processed\analyse\participant_level_loneliness_features.csv
+Group summary: F:\PythonProject\lonely_update\data\processed\analyse\group_signal_summary.csv
+
+DATASET SHAPE
+Daily rows: 856
+Daily columns: 10
+Participants in daily data: 38
+Participants in feature data: 38
+
+CHECK 1: TARGET BALANCE
+loneliness_label
+0    19
+1    19
+Name: count, dtype: int64
+
+CHECK 2: SIGNAL SEPARATION BY FINAL UCLA LABEL
+   loneliness_label  participant_count  ...  mean_high_day_ratio  mean_ucla_score
+0                 0                 19  ...             0.197829        49.736842
+1                 1                 19  ...             0.268426        58.263158
+
+[2 rows x 8 columns]
+
+CHECK 3: WITHIN-PERSON CONSISTENCY
+count    38.000000
+mean      1.391029
+std       0.673158
+min       0.000000
+25%       1.007074
+50%       1.416368
+75%       1.793735
+max       2.543826
+Name: std_daily_loneliness, dtype: float64
+
+CHECK 4: BETWEEN-PERSON VARIABILITY
+count    38.000000
+mean      3.654198
+std       1.772114
+min       1.000000
+25%       2.313920
+50%       3.640476
+75%       4.517677
+max       8.250000
+Name: mean_daily_loneliness, dtype: float64
+
+CHECK 5: TEMPORAL RELATIONSHIP WITH UCLA SCORE
+mean_daily_loneliness          0.595322
+std_daily_loneliness           0.272234
+loneliness_trend_slope         0.096354
+late_minus_early_loneliness   -0.033951
+high_loneliness_day_ratio      0.410029
+ucla_score                     1.000000
+Name: ucla_score, dtype: float64
+
+CHECK 6: FEATURE REDUNDANCY MATRIX
+                             mean_daily_loneliness  ...  high_loneliness_day_ratio
+mean_daily_loneliness                     1.000000  ...                   0.925351
+std_daily_loneliness                      0.609187  ...                   0.540264
+min_daily_loneliness                      0.788743  ...                   0.745187
+max_daily_loneliness                      0.836980  ...                   0.699907
+median_daily_loneliness                   0.975658  ...                   0.920852
+loneliness_trend_slope                    0.451004  ...                   0.525411
+late_minus_early_loneliness               0.322398  ...                   0.372856
+high_loneliness_day_ratio                 0.925351  ...                   1.000000
+
+[8 rows x 8 columns]
+
+TRAINING RECOMMENDATION
+- Do NOT train using daily rows directly because labels are participant-level.
+- Use participant_level_loneliness_features.csv for first model training.
+- Use participant-level train/test split only.
+- Start with Logistic Regression, Random Forest, and XGBoost.
+- Avoid LSTM until baseline models are validated.
