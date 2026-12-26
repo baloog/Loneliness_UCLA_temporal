@@ -1,0 +1,13 @@
+XGBOOST TEMPORAL REGRESSION WITH MASK FEATURES
+============================================================
+
+Participants: 38
+Original day features: 35
+Total model features: 70
+
+MAE  : 4.4263
+RMSE : 5.1006
+R2   : 0.0054
+
+Missing day values were filled using participant-level mean loneliness.
+Observed-mask columns were added so the model knows which values were real.

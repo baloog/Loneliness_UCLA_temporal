@@ -1,0 +1,49 @@
+XGBOOST TEMPORAL BEHAVIOR REGRESSION REPORT
+============================================================
+
+Participants: 38
+Features: 17
+
+FEATURES USED
+- mean_loneliness
+- median_loneliness
+- std_loneliness
+- min_loneliness
+- max_loneliness
+- range_loneliness
+- early_mean
+- middle_mean
+- late_mean
+- late_minus_early
+- trend_slope
+- high_loneliness_ratio
+- longest_high_streak
+- number_of_high_streaks
+- mean_daily_change
+- std_daily_change
+- days_recorded
+
+PERFORMANCE
+MAE  : 4.1213
+RMSE : 4.9032
+R2   : 0.0809
+
+FEATURE IMPORTANCE
+                   feature  importance
+6               early_mean    0.170299
+7              middle_mean    0.098986
+1        median_loneliness    0.096479
+13  number_of_high_streaks    0.073610
+0          mean_loneliness    0.070597
+14       mean_daily_change    0.064101
+2           std_loneliness    0.062910
+15        std_daily_change    0.054938
+16           days_recorded    0.048880
+12     longest_high_streak    0.045136
+10             trend_slope    0.044705
+4           max_loneliness    0.042458
+9         late_minus_early    0.039972
+11   high_loneliness_ratio    0.038871
+3           min_loneliness    0.034613
+5         range_loneliness    0.013445
+8                late_mean    0.000000

@@ -1,0 +1,39 @@
+FINAL LOGISTIC REGRESSION MODEL REPORT
+============================================================
+
+FEATURES USED
+- mean_daily_loneliness
+- high_loneliness_day_ratio
+
+TARGET
+- loneliness_label
+
+CROSS-VALIDATED PERFORMANCE
+Accuracy : 0.6053
+Precision: 0.6000
+Recall   : 0.6316
+F1 Score : 0.6154
+ROC-AUC  : 0.7091
+
+CONFUSION MATRIX
+[[11  8]
+ [ 7 12]]
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+           0       0.61      0.58      0.59        19
+           1       0.60      0.63      0.62        19
+
+    accuracy                           0.61        38
+   macro avg       0.61      0.61      0.60        38
+weighted avg       0.61      0.61      0.60        38
+
+
+FINAL MODEL COEFFICIENTS
+                     feature  coefficient  absolute_importance
+0      mean_daily_loneliness     1.077760             1.077760
+1  high_loneliness_day_ratio    -0.650872             0.650872
+
+MODEL INTERPRETATION
+Positive coefficients mean that higher feature values increase the probability of being classified as high final loneliness.

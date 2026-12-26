@@ -1,0 +1,9 @@
+XGBOOST TEMPORAL REGRESSION
+============================================================
+
+Participants: 38
+Temporal Features: 35
+
+MAE  : 5.0554
+RMSE : 5.8158
+R2   : -0.2931

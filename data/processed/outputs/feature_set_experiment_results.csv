@@ -1,0 +1,6 @@
+experiment,features_used,accuracy_mean,accuracy_std,f1_mean,roc_auc_mean
+C_mean_high_ratio,"mean_daily_loneliness, high_loneliness_day_ratio",0.6071428571428571,0.10594569267279519,0.5933333333333334,0.7291666666666667
+A_mean_only,mean_daily_loneliness,0.5821428571428571,0.08112726208286106,0.5787878787878789,0.675
+B_mean_std,"mean_daily_loneliness, std_daily_loneliness",0.6249999999999999,0.19884872724392935,0.58,0.675
+D_mean_std_days,"mean_daily_loneliness, std_daily_loneliness, days_recorded",0.6285714285714284,0.12946120685994184,0.5768831168831168,0.6666666666666666
+E_all_5_features,"days_recorded, mean_daily_loneliness, std_daily_loneliness, max_daily_loneliness, high_loneliness_day_ratio",0.575,0.15665508713900933,0.5288888888888889,0.575
